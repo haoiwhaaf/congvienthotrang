@@ -1,0 +1,155 @@
+@charset "utf-8";
+/* CSS Document */
+
+/*font import*/
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Montserrat&display=swap');
+
+.bungee-regular {
+  font-family: "Bungee", sans-serif;
+  font-weight: 400;
+  font-style: normal;}
+
+.montserrat-bold {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;}
+
+.montserrat-light {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;}
+
+/*body*/
+body{font-family: "Montserrat", sans-serif; font-size: 16px; background-color: #FFFFFF; color: #0B1D51;}
+
+/*header*/
+header{background: linear-gradient(to top right, #8CCDEB, #725CAD, #0B1D51); padding: 16px; align-items: center; width: 100%; text-transform: capitalize}
+
+.menu{ padding-top: 30px}
+
+.menu ul{margin: 0; padding: 0; list-style: none; display: flex}
+
+.menu ul li a{padding: 10px 20px; text-decoration: none; font-size: 16px; font-weight: 1000; border-radius: 40px; color: #FFFFFF; display: block}
+
+.menu ul li a:hover{background-color: rgba(255,255,255,0.38); color: #FFFFFF}
+
+.menu ul li {position: relative}
+
+.menu ul li .smenu{ 
+	position: absolute; left: 0; top: 100%; display: flex; flex-direction: column; width: 300px; background-color: #0B1D51; display: none; border-radius: 20px
+}
+
+.menu ul li .smenu a{color: #FFFFFF; border-radius: 20px}
+
+.menu ul li .smenu a:hover{background-color: #8CCDEB; color: #725CAD}
+
+.menu ul li:hover .smenu{ 
+	display: block
+}
+
+
+/*text*/
+.tieu-de{font-family: "Bungee", sans-serif; color: #0B1D51; font-size: 35px}
+
+.tieu-de2{font-family: "Bungee", sans-serif; color: #FFFFFF; font-size: 25px}
+
+.tieu-de3{font-family: "Bungee", sans-serif; color: #0B1D51; font-size: 45px}
+
+.tieu-de4{ font-family: "Bungee", sans-serif; color: #FFE3A9; font-size: 25px; margin-bottom: 20px}
+
+.nut-bam1 a{padding: 15px 30px; font-family: "Montserrat", sans-serif; color: #0B1D51; text-decoration: none; background: none; border: solid 2px #0B1D51; border-radius: 30px; margin-top: 15px}
+
+.nut-bam1 a:hover{color: #FFFFFF; background-color: #725CAD; border: none}
+
+
+.nut-bam2 a{padding: 15px 30px; font-family: "Montserrat", sans-serif; color: #FFFFFF; text-decoration: none; background: none; border: solid 2px #FFFFFF; border-radius: 30px; margin-top: 15px; font-weight: 900}
+
+.nut-bam2 a:hover{color: #0B1D51; background-color: #FFE3A9; border: none}
+
+.nut-bam3{padding: 15px 30px; font-family: "Montserrat", sans-serif; color: #0B1D51; text-decoration: none; background: none; border: solid 2px #0B1D51; border-radius: 30px; margin-top: 15px}
+
+.nut-bam3:hover{color: #FFFFFF; background-color: #725CAD; border: none}
+
+.thut-dong{text-indent: 40px}
+
+.ten-sp{font-weight: 700}
+
+.gia{font-size: 14px}
+
+/*main*/
+/*gioi thieu*/
+.gioi-thieu{align-items: center; width: 100%; height: 100%}
+
+.img-gt{border-radius: 10px}
+
+/*thu vien*/
+.img-tv{width: 100%; border-radius: 10px; object-fit: cover; transition: transform 1s ease;}
+
+.img-tv:hover {
+ transform: scale(1.1);  
+  filter: blur(3px);
+}
+
+/*tin tuc*/
+
+.tt a{text-decoration: none}
+
+.ttuc-box{width: 100%;min-height: 200px; background-color: #FFE3A9; border-radius: 10px; padding: 20px;}
+
+.ttuc-box:hover{background-color: #8CCDEB}
+
+.ttuc-box h3{text-decoration: none; font-size: 18px}
+
+.ttuc-box p{font-size: 14px}
+
+/*cua hang*/
+.store-outline{width: 100%; padding: 20px; border: 1px solid #8CCDEB; border-radius: 10px}
+
+.store-outline:hover{background-color: #FFE3A9; border: none}
+
+.img-store{border-radius: 5px}
+
+.chang a{text-decoration: none}
+
+
+/*footer*/
+footer{background: linear-gradient(to top right, #8CCDEB, #725CAD, #0B1D51); padding: 80px 0 15px 0; align-items: center; width: 100%; color: #FFFFFF}
+
+.day{background-color: #0B1D51; width: 100%; padding: 5px; color: #FFFFFF}
+
+.link1{text-decoration: none; font-weight: bolder; color: #FFFFFF}
+
+.footer-text{width: 100%}
+
+.footer-text ul{list-style: none; padding: 0 0px 0 10px; font-size: 14px}
+
+.footer-text ul li{padding: 5px}
+
+.footer-text ul li b{font-weight: 900}
+
+.footer-text ul li a{text-decoration: none; color: #FFFFFF; padding: 5px; border-radius: 10px} 
+
+.footer-text ul li a:hover{ text-decoration: underline;color: #FFE3A9} 
+
+/*nho*/
+#nho{
+	width: 100%; min-height: 400px; background-image: url(../img/SECTION.png);  background-repeat: no-repeat; background-size: cover; background-position: center center;padding: 20px 0; margin: 20px 0; border-radius: 0 0 10px 10px
+}
+
+/*lien he*/
+
+.form{width: 100%; margin: 5px 0; padding: 10px; border-radius: 10px; background-color: #FFFFFF; font-family: "Montserrat", sans-serif; color: #0B1D51; border: solid 1px #0B1D51}
+
+.lienhe-text{width: 100%}
+
+.lienhe-text ul{list-style: none; padding: 0 0px 0 10px; font-size: 14px}
+
+.lienhe-text ul li{padding: 5px}
+
+.lienhe-text ul li b{font-weight: 900}
+
+.lienhe-text ul li a{text-decoration: none; color: #0B1D51 ; padding: 5px; border-radius: 10px} 
+
+.lienhe-text ul li a:hover{ text-decoration: underline;color: #725CAD} 
